@@ -1,0 +1,16 @@
+xarray
+netCDF4
+dask
+bottleneck
+numpy
+pandas
+scipy
+matplotlib
+cartopy
+cmocean
+pooch
+scikit-learn
+xgboost
+statsmodels
+seaborn
+joblib
