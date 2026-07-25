@@ -2,7 +2,7 @@
 
 ## Dashboard Preview
 
-![GBR Ocean Acidification Dashboard](/Users/vinayaksonter/Desktop/Screenshot 2026-07-24 at 10.42.08 AM.png)
+![GBR Ocean Acidification Dashboard](GBR_Dashboard.png)
 
 ## Overview
 
