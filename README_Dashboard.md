@@ -2,7 +2,8 @@
 
 ## Dashboard Preview
 
-![GBR Ocean Acidification Dashboard](GBR_Dashboard.png)
+![GBR Ocean Acidification Dashboard](<img width="1003" height="804" alt="Screenshot 2026-07-24 at 10 42 08 AM" src="https://github.com/user-attachments/assets/f9833f4e-f8ad-46dc-8c43-78df583c9438" />
+)
 
 ## Overview
 
